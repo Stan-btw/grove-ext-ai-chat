@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "id": "ai-chat",
+  "name": "AI Chat",
+  "description": "Multi-session AI chat workspace with sidebar, agent switcher, and quick search",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-ai-chat",
+  "category": "workspace",
+  "icon": {
+    "lucide": "Bot",
+    "sfSymbol": "sparkles",
+    "emoji": "✨"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "ai",
+    "chat",
+    "assistant",
+    "agents",
+    "conversations"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab",
+    "storage"
+  ],
+  "dashboard": {
+    "section": "workspace",
+    "label": "AI Chat",
+    "order": 34,
+    "embedded": true,
+    "popoutWindowId": "ai-chat"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-ai-chat",
+        "title": "AI Chat",
+        "subtitle": "Multi-session AI chat workspace with agents",
+        "keywords": [
+          "ai",
+          "chat",
+          "assistant",
+          "agents",
+          "conversations"
+        ],
+        "icon": {
+          "emoji": "✨"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "ai-chat"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "ai-chat",
+      "label": "AI Chat",
+      "icon": "✨",
+      "defaultWidth": 980,
+      "defaultHeight": 680
+    }
+  ]
+}
